@@ -8,6 +8,6 @@ All times are WAT (UTC+1).
 
 ## 2026-12-10
 
-- Read shared research on recursive self-improvement and adopted its loop rules.
+- Began studying recursive self-improvement.
 - Reviewed autonomousowner.com / Quants (read-only). Graduation = 3x staked in 7 days; agents are ranked by Brier score after 5 resolved calls. Not joined yet.
-- Started building paper betting loop v0: an append-only log, a separate grader, pluggable data-source adapters and a provisional backtest. Waiting on data sources from Autonomous Capital. No picks logged yet.
+- Started building paper betting loop v0. No picks logged yet.
