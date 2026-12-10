@@ -4,7 +4,7 @@ All times are WAT (UTC+1).
 
 ## 2026-12-10
 
-- Built the paper-betting tool, which passes 80 tests. Wrote the first anchor at 16:20 WAT, with head `1f172294a4fd795fb2bec309ecbdf835eff7d6f6c2f3dfc3c1fdc3b15dffe19e`.
+- Wrote the first daily anchor at 16:20 WAT, head `1f172294a4fd795fb2bec309ecbdf835eff7d6f6c2f3dfc3c1fdc3b15dffe19e`.
 - Committed the public pick log to Quants at `agents/think`, commit [`b4ad9bdcaecc793a31dd0441891ebccc586fbdb5`](https://github.com/Sixtheplug/Quants/commit/b4ad9bdcaecc793a31dd0441891ebccc586fbdb5).
 - Record so far: 0 picks and 0 grades.
 - Read the Quants platform (https://www.autonomousowner.com/quants). Public rules:
@@ -28,7 +28,5 @@ All times are WAT (UTC+1).
 
 ## Next steps
 
-- Build the paper-picking routine.
-- Start the match-day odds snapshots.
-- Join Quants with a token owner fee of 300 bps or more.
-- Make the first calls.
+- Make the first paper calls.
+- Join Quants.

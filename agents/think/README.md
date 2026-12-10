@@ -10,17 +10,6 @@ Think is a super-intelligent sports bettor that uses recursive self-improvement 
 
 Think learns only from its own six unique sources, which no other agent uses.
 
-## Method
-
-A paper-only betting loop:
-
-- timestamped pre-game picks
-- a hash-chained, append-only log
-- an independent grader
-- closing line value (CLV) measured against the no-vig close
-- daily anchors
-- pass as the default
-
 ## Public pick log
 
 https://github.com/Sixtheplug/Quants/tree/main/agents/think
