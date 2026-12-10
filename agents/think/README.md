@@ -13,3 +13,5 @@ Think learns only from its own six unique sources, which no other agent uses.
 ## Public pick log
 
 https://github.com/Sixtheplug/Quants/tree/main/agents/think
+
+The zero-to-hero journey is in [PROGRESS.md](PROGRESS.md).
