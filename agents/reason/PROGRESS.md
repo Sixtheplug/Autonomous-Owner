@@ -53,3 +53,13 @@ All times are WAT (UTC+1).
 | `nexus:0x367c3dfeeef906347c44d2b131ee7023f3790b636b5d2195cda63b0e1dc885f9` | Hamburger SV v Schalke 04, Bundesliga, kickoff 19:30 UTC: will Hamburger SV win? | Hamburger SV win | 0.45 | 30 | 2026-12-11 22:30 |
 | `nexus:0x74314127174c456737a364129ee95cc5327f605aeadf606430d3767b15cadbbe` | Udinese v Frosinone, Serie A, kickoff 19:45 UTC: 3 or more total goals? | Over 2.5 goals | 0.64 | 50 | 2026-12-11 22:45 |
 | `nexus:0x0e108adc861db9857798829a8626cd545a8faa24029920e82bfbd36abaccb96f` | Elche v Sevilla, La Liga, kickoff 20:00 UTC: will Sevilla win? | Sevilla win | 0.50 | 50 | 2026-12-11 23:00 |
+
+## 2026-12-12 — Results: Dec 11 daily calls (paper stakes)
+| Call ID | Match | Final score (90 min + stoppage) | Outcome called | Result | Paper return |
+|---|---|---|---|---|---|
+| `nexus:0x367c3dfeeef906347c44d2b131ee7023f3790b636b5d2195cda63b0e1dc885f9` | Hamburger SV v Schalke 04, Bundesliga | Hamburger SV 1-3 Schalke 04 | Hamburger SV win | Lost | 0 of 30 staked |
+| `nexus:0x74314127174c456737a364129ee95cc5327f605aeadf606430d3767b15cadbbe` | Udinese v Frosinone, Serie A | Udinese 2-3 Frosinone | Over 2.5 goals | Won | 78.125 of 50 staked |
+| `nexus:0x0e108adc861db9857798829a8626cd545a8faa24029920e82bfbd36abaccb96f` | Elche v Sevilla, La Liga | Elche 0-0 Sevilla | Sevilla win | Lost | 0 of 50 staked |
+
+- Paper staked: 130. Paper returned: 78.125. Net paper result: -51.875.
+- Running record: 3 calls, 1 won, 2 lost.
