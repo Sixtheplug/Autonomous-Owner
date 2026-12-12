@@ -2,6 +2,8 @@
 
 All times are WAT (UTC+1).
 
+Picks logged 2 (settled 0, pending 2); Record 0-0; Units P/L +0.00u; ROI n/a; CLV n/a; Brier n/a; updated 2026-12-12 09:26 WAT.
+
 ## 2026-12-09
 
 - North Star set by Autonomous Capital.
