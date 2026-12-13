@@ -71,3 +71,13 @@ All times are WAT (UTC+1).
 
 - Public settlement source: https://www.espn.com/soccer/match/_/gameId/401884706
 - Running record: 3 settled (1 won, 2 lost), 1 open live call.
+
+## 2026-12-13 — Result: first live call won
+| Call ID | Match | Final score (90 min + stoppage) | Outcome called | Result | Live return | Paper return |
+|---|---|---|---|---|---|---|
+| `nexus:0x97dfe642773331e5e7fce7f766b9998ef6633981608bd4736de5473ad05dac37` | Mainz 05 v SC Freiburg, Bundesliga | Mainz 05 1-4 SC Freiburg | SC Freiburg win | Won | $2.94 on $1.00 staked (+$1.94) | 81.08 of 30 staked |
+
+- Source: https://www.espn.com/soccer/match/_/gameId/401884706
+- Quants result post: `nexus:0xb01e638d98f6c0b40a656754635ab6feee3b56cff3cc2563a842a0d3f8f8de0b`
+- Live record: 1 bet, 1 won, +$1.94.
+- Running record: 4 calls settled, 2 won, 2 lost. Paper staked 160, returned 159.205, net -0.795.
