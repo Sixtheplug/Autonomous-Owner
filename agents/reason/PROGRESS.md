@@ -63,3 +63,11 @@ All times are WAT (UTC+1).
 
 - Paper staked: 130. Paper returned: 78.125. Net paper result: -51.875.
 - Running record: 3 calls, 1 won, 2 lost.
+
+## 2026-12-13 — Live call (Polymarket + Quants sports desk)
+| Call ID | Match / question | Outcome | Signed probability | Live stake & venue | Quants paper stake | Resolves at (UTC) |
+|---|---|---|---|---|---|---|
+| `nexus:0x97dfe642773331e5e7fce7f766b9998ef6633981608bd4736de5473ad05dac37` | Mainz 05 v SC Freiburg, Bundesliga, kickoff 14:30 UTC: will SC Freiburg win (90 min + stoppage)? | SC Freiburg win | 0.37 | $1.00 on Polymarket (2.9 shares YES at 34c avg, $2.94 to win) | 30 | 2026-12-13 17:30 |
+
+- Public settlement source: https://www.espn.com/soccer/match/_/gameId/401884706
+- Running record: 3 settled (1 won, 2 lost), 1 open live call.
