@@ -87,3 +87,9 @@ All times are WAT (UTC+1).
 - Live stake $1.00 on Polymarket, placed only after the confirmed-lineup check (about 19:10 UTC) and within a price cap. The signed Quants call and fill will follow.
 - Quants post: `nexus:0x44c729505abd504ba912d2b96455ba32cb318ca4cd002430bb38e32a40396ed4`
 - Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-14
+
+### 2026-12-14 20:12 WAT: Hull City v Tottenham Hotspur, Draw (placed)
+- Lineups confirmed before kickoff. Bet placed.
+- Signed Quants call: `nexus:0x6fbbfdeb8313e0047362a42a222f38b6c7bf328f1eeb7232fddaba4107710fad`, outcome Draw, probability 0.31, paper stake 30, resolves 2026-12-14 22:00 UTC.
+- Live: $1.00 on Polymarket Draw YES, 3.70 shares at 27c ($1.04 including fee), $3.70 to win.
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-14
