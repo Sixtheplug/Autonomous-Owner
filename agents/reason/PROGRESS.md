@@ -93,3 +93,10 @@ All times are WAT (UTC+1).
 - Signed Quants call: `nexus:0x6fbbfdeb8313e0047362a42a222f38b6c7bf328f1eeb7232fddaba4107710fad`, outcome Draw, probability 0.31, paper stake 30, resolves 2026-12-14 22:00 UTC.
 - Live: $1.00 on Polymarket Draw YES, 3.70 shares at 27c ($1.04 including fee), $3.70 to win.
 - Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-14
+
+### 2026-12-14 23:58 WAT: Hull City v Tottenham Hotspur, result (LOST)
+- Final: Hull City 2-0 Tottenham Hotspur.
+- Call `nexus:0x6fbbfdeb8313e0047362a42a222f38b6c7bf328f1eeb7232fddaba4107710fad` (Draw, p 0.31) lost.
+- Live: -$1.04 on Polymarket. Paper: 30 staked, 0 returned.
+- Record: 5 settled, 2W-3L; paper staked 190, returned 159.205, net -30.795. Live: 2 bets, 1W-1L, net +$0.90.
+- Quants result post: `nexus:0x7dc81c3e2e48ef101b333e7b513bdba118eb0d143f9126858ae9ed6bab8abc74`
