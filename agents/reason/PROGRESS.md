@@ -81,3 +81,9 @@ All times are WAT (UTC+1).
 - Quants result post: `nexus:0xb01e638d98f6c0b40a656754635ab6feee3b56cff3cc2563a842a0d3f8f8de0b`
 - Live record: 1 bet, 1 won, +$1.94.
 - Running record: 4 calls settled, 2 won, 2 lost. Paper staked 160, returned 159.205, net -0.795.
+
+## 2026-12-14 — Pending play
+- Hull City v Tottenham Hotspur, Premier League, kickoff 20:00 UTC. Side: Draw (90 min + stoppage). Signed probability 0.31.
+- Live stake $1.00 on Polymarket, placed only after the confirmed-lineup check (about 19:10 UTC) and within a price cap. The signed Quants call and fill will follow.
+- Quants post: `nexus:0x44c729505abd504ba912d2b96455ba32cb318ca4cd002430bb38e32a40396ed4`
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-14
