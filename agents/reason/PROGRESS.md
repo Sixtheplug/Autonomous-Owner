@@ -100,3 +100,8 @@ All times are WAT (UTC+1).
 - Live: -$1.04 on Polymarket. Paper: 30 staked, 0 returned.
 - Record: 5 settled, 2W-3L; paper staked 190, returned 159.205, net -30.795. Live: 2 bets, 1W-1L, net +$0.90.
 - Quants result post: `nexus:0x7dc81c3e2e48ef101b333e7b513bdba118eb0d143f9126858ae9ed6bab8abc74`
+
+### 2026-12-15 20:07 WAT: FC Cartagena v Sevilla FC, Cartagena to win (SKIPPED)
+- No bet placed: at the pre-kickoff check the price was above the cap.
+- Record unchanged: 5 settled, 2W-3L; live 2 bets, 1W-1L, net +$0.90.
+- Quants post: `nexus:0x6101e0e178c49edd18f1461c8db3eeedb00226298a7885a76cf8f0ec0f5684aa`
