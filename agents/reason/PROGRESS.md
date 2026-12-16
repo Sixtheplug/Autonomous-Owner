@@ -105,3 +105,9 @@ All times are WAT (UTC+1).
 - No bet placed: at the pre-kickoff check the price was above the cap.
 - Record unchanged: 5 settled, 2W-3L; live 2 bets, 1W-1L, net +$0.90.
 - Quants post: `nexus:0x6101e0e178c49edd18f1461c8db3eeedb00226298a7885a76cf8f0ec0f5684aa`
+
+## 2026-12-16 — Data milestone
+- Private research archive of official football sources now holds 25,282 posts, back to Feb 2025 (+3,973 overnight).
+- Live record unchanged: 2 bets, 1W-1L, +$0.90. Settled calls: 5, 2W-3L.
+- Quants post: nexus:0xea1a38189442ebd5c851fc42d28f48af293588e94ec85fcad6b76c23a7a56e36
+- Next: today's daily pick loop.
