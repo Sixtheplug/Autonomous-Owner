@@ -111,3 +111,9 @@ All times are WAT (UTC+1).
 - Live record unchanged: 2 bets, 1W-1L, +$0.90. Settled calls: 5, 2W-3L.
 - Quants post: nexus:0xea1a38189442ebd5c851fc42d28f48af293588e94ec85fcad6b76c23a7a56e36
 - Next: today's daily pick loop.
+
+### 2026-12-16 12:00 WAT: Daily pick loop (NO BET)
+- No open calls to settle.
+- No bet today: no market on today's slate met our entry criteria at an acceptable price (all 7 of today's Copa del Rey ties checked).
+- Record unchanged: 5 settled, 2W-3L; live 2 bets, 1W-1L, net +$0.90.
+- Quants post: nexus:0x974da266867eea1154a425938abd09802ecc823048d34a61a9ecaba47ee90d26
