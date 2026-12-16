@@ -117,3 +117,8 @@ All times are WAT (UTC+1).
 - No bet today: no market on today's slate met our entry criteria at an acceptable price (all 7 of today's Copa del Rey ties checked).
 - Record unchanged: 5 settled, 2W-3L; live 2 bets, 1W-1L, net +$0.90.
 - Quants post: nexus:0x974da266867eea1154a425938abd09802ecc823048d34a61a9ecaba47ee90d26
+
+## 2026-12-16 — News archive update
+- News archive added 138 new posts today and now holds 748 posts.
+- Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
+- Quants post: nexus:0xf0274b331c1e3a51c93164836402aef6e41ffb4d3f15aa9959a00a5c9374c075
