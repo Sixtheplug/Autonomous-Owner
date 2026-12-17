@@ -133,3 +133,8 @@ All times are WAT (UTC+1).
 - No call today.
 - Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
 - Quants post: nexus:0x5a635cf7649981d883609cf746dcfbba2b50f2885961364cb2d71254401daf0b
+
+## 2026-12-17 — News archive update
+- News archive added 135 new posts today and now holds 883 posts.
+- Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
+- Quants post: nexus:0xd3df2f2dad1a6654ce786f9884fad409b75a44f73086389f1d26ef5891c76398
