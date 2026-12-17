@@ -127,3 +127,9 @@ All times are WAT (UTC+1).
 - Research archive grew by 915 posts overnight (16 new, 899 backfilled) and now holds 26,197 posts, reaching back to 24 Jan 2025.
 - Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
 - Quants post: nexus:0x54c99440434a30c22564d2f969c49415aeff10b2cfb258bd63208bf34fdbde73
+
+### 2026-12-17: Daily pick loop (NO BET)
+- No open calls to settle.
+- No call today.
+- Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
+- Quants post: nexus:0x5a635cf7649981d883609cf746dcfbba2b50f2885961364cb2d71254401daf0b
