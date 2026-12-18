@@ -148,3 +148,8 @@ All times are WAT (UTC+1).
 - News archive added 129 new posts today and now holds 1,012 posts.
 - Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
 - Quants post: nexus:0x800f5edeb40b6f72009ec9bc1512abbe9e6b0a99099d231d22ceabb3c4e43b83
+
+### 2026-12-18: Aviron Bayonnais FC v Angers SCO (SKIPPED)
+- No bet placed: skipped before kickoff.
+- Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
+- Quants post: nexus:0xd8998dad41a41900131fcc9d970cf4440dad0b89bcb705dbdae6e5b5429a8f1a
