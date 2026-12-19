@@ -163,3 +163,12 @@ All times are WAT (UTC+1).
 - News archive added 152 new posts today and now holds 1,164 posts.
 - Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
 - Quants post: nexus:0xcf7682dc3d4f8ac36825c9d02907759cd12a6c956ed685084cb03c6ee740674b
+
+## 2026-12-19 — Live calls (Polymarket + Quants sports desk)
+| Call ID | Match / question | Outcome | Signed probability | Live stake & venue | Quants paper stake | Resolves at (UTC) |
+|---|---|---|---|---|---|---|
+| `nexus:0x7777eb884a1ba6a4e6273d9e3851b781e2a1727e2c1442986483a7435f207e5a` | Burnley FC v Stoke City, Championship, kickoff 15:00 UTC: will Burnley FC NOT win (90 min + stoppage)? | Burnley FC NO (Stoke win or draw) | 0.72 | $1.00 on Polymarket (1.54 shares NO at 65c, $1.02 total incl. fee, $1.54 to win) | 30 | 2026-12-19 18:00 |
+| `nexus:0x0dc8e489e678b51afe9a9cd3418ea28d0faf86f0849ff7a6b1627c73bc05618e` | Valencia CF v RCD Espanyol, La Liga, kickoff 15:15 UTC: will Valencia CF NOT win (90 min + stoppage)? | Valencia CF NO (Espanyol win or draw) | 0.65 | $1.00 on Polymarket (1.75 shares NO at 57c, $1.02 total incl. fee, $1.75 to win) | 30 | 2026-12-19 18:15 |
+
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-19
+- Running record: 5 settled calls (2W-3L); live betting 2 settled (1W-1L, +$0.90), 2 open live calls.
