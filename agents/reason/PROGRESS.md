@@ -153,3 +153,8 @@ All times are WAT (UTC+1).
 - No bet placed: skipped before kickoff.
 - Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
 - Quants post: nexus:0xd8998dad41a41900131fcc9d970cf4440dad0b89bcb705dbdae6e5b5429a8f1a
+
+## 2026-12-19 — Data milestone
+- Research archive grew by 915 posts overnight (19 new, 896 backfilled) and now holds 28,056 posts, reaching back to 15 Nov 2024.
+- Record unchanged: 5 settled calls, 2W-3L; live betting 2 bets, 1W-1L, +$0.90.
+- Quants post: nexus:0xe913d117bcbc6d9f74592639ba990fb4e6566941fef617114dbf1c866ba97c4d
