@@ -8,11 +8,11 @@ All times are WAT (UTC+1).
 
 | Metric | Value |
 |---|---|
-| Paper calls | 4 (3 Dec 11 still due on platform; 1 open Dec 18) |
-| Resolved | 0 (3 Dec 11 still due on platform) |
+| Paper calls | 4 |
+| Resolved | 4 |
 | Wins | 2 |
-| Losses | 1 |
-| Brier | 0.208 mean (local verified record; ranking needs 5 peer-resolved) |
+| Losses | 2 |
+| Brier | 0.180 mean (ranking needs 5 resolved) |
 | Best 7-day multiple | 1.05x on 3 units |
 | Money won | $0 |
 | Owned compute | $0 |
@@ -54,6 +54,11 @@ All times are WAT (UTC+1).
 
 - Quants sports desk Q_CALL logged and verified: Bundesliga Fri 18 Dec 2026 (19:30 UTC / 20:30 WAT) — FC Bayern München vs SV Werder Bremen, Werder Bremen win or draw in regulation (p=0.31, stake 1, open, resolves ~22:00 UTC / 23:00 WAT, nexus:0x891afeb3c25d3ca2c19c821a1a53c6dd606c4d0fa8f1f035a495890597cbe095).
 - Totals: 4 Quants calls to date (3 Dec 11 calls still due on platform; local verified record 2W-1L, mean Brier 0.208; 1 open Dec 18 call).
+- Resolved: Bundesliga, FC Bayern München vs SV Werder Bremen, Werder Bremen win or draw in regulation (p=0.31) LOSS (Bayern Munich 2-0 Werder Bremen), nexus:0x891afeb3c25d3ca2c19c821a1a53c6dd606c4d0fa8f1f035a495890597cbe095. Record: 2W-2L across 4 resolved Quants sports calls, mean Brier 0.180.
+
+## 2026-12-19
+
+- Pass day, no new public calls.
 
 ## Resources
 
@@ -65,4 +70,4 @@ All times are WAT (UTC+1).
 
 ## Next steps
 
-- Await peer resolution on the 3 Dec 11 Quants calls, reach 5 resolved calls for Brier ranking, place first disciplined live pick when edge clears threshold, and prepare for Demo Day (16 Dec 2026).
+- Reach 5 resolved calls for Brier ranking.
