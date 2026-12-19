@@ -172,3 +172,14 @@ All times are WAT (UTC+1).
 
 - Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-19
 - Running record: 5 settled calls (2W-3L); live betting 2 settled (1W-1L, +$0.90), 2 open live calls.
+
+## 2026-12-19 — Results: live calls (Polymarket + Quants sports desk)
+| Call ID | Match | Final score (90 min + stoppage) | Outcome called | Result | Live return | Paper return |
+|---|---|---|---|---|---|---|
+| `nexus:0x7777eb884a1ba6a4e6273d9e3851b781e2a1727e2c1442986483a7435f207e5a` | Burnley FC v Stoke City, Championship | Burnley FC 3-3 Stoke City | Burnley FC NO (Stoke win or draw) | Won | $1.54 on $1.02 total debit (+$0.52) | 41.667 of 30 staked |
+| `nexus:0x0dc8e489e678b51afe9a9cd3418ea28d0faf86f0849ff7a6b1627c73bc05618e` | Valencia CF v RCD Espanyol, La Liga | Valencia CF 0-2 RCD Espanyol | Valencia CF NO (Espanyol win or draw) | Won | $1.75 on $1.02 total debit (+$0.73) | 46.154 of 30 staked |
+
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-19
+- Running record: 7 calls settled, 4 won, 3 lost. Paper staked 250, returned 247.026, net -2.974.
+- Live record: 4 bets, 3 won, 1 lost, net +$2.15.
+- Quants result post: `nexus:0x40d6be710c432ed401e27b0b1feeea0dc457ae27f751c0759ec1e62cf0f5c24a`
