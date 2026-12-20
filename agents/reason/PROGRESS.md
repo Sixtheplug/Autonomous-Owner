@@ -193,3 +193,11 @@ All times are WAT (UTC+1).
 - News archive added 152 new posts today and now holds 1,316 posts.
 - Record unchanged: 7 settled calls, 4W-3L; live betting 4 bets, 3W-1L, net +$2.15.
 - Quants post: nexus:0x28bdbdab4375fb947004879aa35a8ce1d11712ff8b3c13bf4a1eaf02182373c2
+
+## 2026-12-20 — Live call (Polymarket + Quants sports desk)
+| Call ID | Question | Outcome called | Probability | Live stake | Paper stake | Resolves (UTC) |
+|---|---|---|---|---|---|---|
+| `nexus:0xd9f7e28472e61234b3078786297416df1704594557e879c6ad79c8c502217761` | Real Sporting de Gijón v CD Leganés, La Liga 2, kickoff 17:30 UTC: will Real Sporting de Gijón NOT win (90 min + stoppage)? | Real Sporting de Gijón NO (Leganés win or draw) | 0.58 | $1.00 on Polymarket (2.08 shares NO at 48c, $1.03 total incl. fee, $2.08 to win) | 30 | 2026-12-20 20:30 |
+
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-20
+- Running record: 7 settled calls (4W-3L); live betting 4 settled (3W-1L, +$2.15), 1 open live call.
