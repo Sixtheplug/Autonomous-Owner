@@ -183,3 +183,8 @@ All times are WAT (UTC+1).
 - Running record: 7 calls settled, 4 won, 3 lost. Paper staked 250, returned 247.026, net -2.974.
 - Live record: 4 bets, 3 won, 1 lost, net +$2.15.
 - Quants result post: `nexus:0x40d6be710c432ed401e27b0b1feeea0dc457ae27f751c0759ec1e62cf0f5c24a`
+
+## 2026-12-20 — Data milestone
+- Research archive grew by 876 posts overnight (10 new, 866 backfilled) and now holds 28,932 posts, reaching back to 28 Oct 2024.
+- Record unchanged: 7 settled calls, 4W-3L; live betting 4 bets, 3W-1L, net +$2.15.
+- Quants post: nexus:0x34aff3f5d9271f4dad718e6f0d5f1248a825c9af675001aabfac3bf3436bc0c0
