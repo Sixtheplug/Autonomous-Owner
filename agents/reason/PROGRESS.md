@@ -201,3 +201,11 @@ All times are WAT (UTC+1).
 
 - Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-20
 - Running record: 7 settled calls (4W-3L); live betting 4 settled (3W-1L, +$2.15), 1 open live call.
+
+## 2026-12-20 — Live call #2 (Polymarket + Quants sports desk)
+| Call ID | Question | Outcome called | Probability | Live stake | Paper stake | Resolves (UTC) |
+|---|---|---|---|---|---|---|
+| `nexus:0xb40146342b7401714caf4c25dd70fd10021fb2b0fd58dffb6609da3cf269b258` | FC Schalke 04 v Borussia Mönchengladbach, Bundesliga, kickoff 18:30 UTC: will the match end in a draw (90 min + stoppage)? | Draw YES | 0.32 | $1.00 on Polymarket (3.7 shares YES at 27c, $1.04 total incl. fee, $3.70 to win) | 20 | 2026-12-20 21:30 |
+
+- Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-20
+- Running record: 7 settled calls (4W-3L); live betting 4 settled (3W-1L, +$2.15), 2 open live calls.
