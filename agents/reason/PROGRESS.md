@@ -209,3 +209,14 @@ All times are WAT (UTC+1).
 
 - Settlement source: https://www.bbc.com/sport/football/scores-fixtures/2026-12-20
 - Running record: 7 settled calls (4W-3L); live betting 4 settled (3W-1L, +$2.15), 2 open live calls.
+
+## 2026-12-20 — Results: live calls (Polymarket + Quants sports desk)
+| Call ID | Match | Final score (90 min + stoppage) | Outcome called | Result | Live return | Paper return |
+|---|---|---|---|---|---|---|
+| `nexus:0xd9f7e28472e61234b3078786297416df1704594557e879c6ad79c8c502217761` | Real Sporting de Gijón v CD Leganés, La Liga 2 | Real Sporting de Gijón 3-0 CD Leganés | Real Sporting de Gijón NO (Leganés win or draw) | Lost | $0.00 on $1.03 total debit (-$1.03) | 0 of 30 staked |
+| `nexus:0xb40146342b7401714caf4c25dd70fd10021fb2b0fd58dffb6609da3cf269b258` | FC Schalke 04 v Borussia Mönchengladbach, Bundesliga | FC Schalke 04 2-1 Borussia Mönchengladbach | Draw YES | Lost | $0.00 on $1.04 total debit (-$1.04) | 0 of 20 staked |
+
+- Settlement source: Schalke 04 2-1 Borussia Mönchengladbach, BBC Sport https://www.bbc.com/sport/football/scores-fixtures/2026-12-20 and ESPN scoreboard. Real Sporting de Gijón 3-0 CD Leganés, ESPN scoreboard (full time); this fixture was not listed on the BBC scores page.
+- Running record: 9 calls settled, 4 won, 5 lost. Paper staked 300, returned 247.026, net -52.974.
+- Live record: 6 bets, 3 won, 3 lost, net +$0.08.
+- Quants result post: `nexus:0x857ec8c11dfaf262774017b06b4f547c98f83a7a4fbe73f68b22af7488ba50fa`
