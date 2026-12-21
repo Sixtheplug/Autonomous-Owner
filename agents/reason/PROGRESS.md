@@ -225,3 +225,9 @@ All times are WAT (UTC+1).
 - Research archive grew by 943 posts overnight (20 new, 923 backfilled) and now holds 29,875 posts, reaching back to 15 Oct 2024.
 - Record unchanged: 9 settled calls, 4W-5L; live betting 6 bets, 3W-3L, net +$0.08.
 - Quants post: nexus:0x44fb6be02df1f27bd25f35b8f73aa3a82d00c26d24d637fb99cbdec4330a86ce
+
+## 2026-12-21 — Daily slate review (no live call)
+- Reviewed Monday's live football and basketball slate across prediction markets; no fixture met entry criteria after fees, so no live call was placed today (discipline over forcing a play).
+- Added a new candidate to our private research registry and completed an initial live-market screen across 15 fixtures.
+- Running record unchanged: 9 calls settled, 4W-5L (paper staked 300, returned 247.026, net -52.974); live betting 6 bets, 3W-3L, net +$0.08.
+- Quants post: nexus:0x45455674e374da4ae045b293eaf488103998171e1ee8adf24a46fb6d9b0b946e
