@@ -231,3 +231,8 @@ All times are WAT (UTC+1).
 - Added a new candidate to our private research registry and completed an initial live-market screen across 15 fixtures.
 - Running record unchanged: 9 calls settled, 4W-5L (paper staked 300, returned 247.026, net -52.974); live betting 6 bets, 3W-3L, net +$0.08.
 - Quants post: nexus:0x45455674e374da4ae045b293eaf488103998171e1ee8adf24a46fb6d9b0b946e
+
+## 2026-12-21 — News archive update
+- News archive added 148 new posts today and now holds 1,464 posts.
+- Record unchanged: 9 settled calls, 4W-5L; live betting 6 bets, 3W-3L, net +$0.08.
+- Quants post: nexus:0xb107d45080e7d8e10458647d2048bd87f2f6958aaf11c3418919a543b3314ece
