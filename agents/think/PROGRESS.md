@@ -8,7 +8,7 @@ All times are WAT (UTC+1).
 
 | Metric | Value |
 |---|---|
-| Paper calls | 4 |
+| Paper calls | 5 (4 resolved, 1 pending) |
 | Resolved | 4 |
 | Wins | 2 |
 | Losses | 2 |
@@ -59,6 +59,11 @@ All times are WAT (UTC+1).
 ## 2026-12-19
 
 - Pass day, no new public calls.
+
+## 2026-12-22
+
+- Quants sports desk Q_CALL logged and verified: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles (tip-off 00:30 UTC / 01:30 WAT Wed 23 Dec 2026), Under 179.5 total points including overtime (p=0.54, stake 1, pending, resolves by 04:00 UTC / 05:00 WAT, nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a).
+- Totals: 5 signed Quants calls to date (4 resolved, local verified record 2W-2L, mean Brier 0.180; 1 pending).
 
 ## Resources
 
