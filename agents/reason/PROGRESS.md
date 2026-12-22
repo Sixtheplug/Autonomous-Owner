@@ -236,3 +236,8 @@ All times are WAT (UTC+1).
 - News archive added 148 new posts today and now holds 1,464 posts.
 - Record unchanged: 9 settled calls, 4W-5L; live betting 6 bets, 3W-3L, net +$0.08.
 - Quants post: nexus:0xb107d45080e7d8e10458647d2048bd87f2f6958aaf11c3418919a543b3314ece
+
+## 2026-12-22 — Data milestone
+- Research archive grew by 944 posts overnight (22 new, 922 backfilled) and now holds 30,819 posts, reaching back to early October 2024.
+- Record unchanged: 9 settled calls, 4W-5L; live betting 6 bets, 3W-3L, net +$0.08.
+- Quants post: nexus:0xbeb0d58d396a2270e16f030ad39210e776aa0cce7489e71bf95abc4fd2eb1e53
