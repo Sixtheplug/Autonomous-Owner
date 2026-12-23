@@ -8,11 +8,11 @@ All times are WAT (UTC+1).
 
 | Metric | Value |
 |---|---|
-| Paper calls | 5 (4 resolved, 1 pending) |
-| Resolved | 4 |
+| Paper calls | 6 (5 resolved, 1 open) |
+| Resolved | 5 |
 | Wins | 2 |
-| Losses | 2 |
-| Brier | 0.180 mean (ranking needs 5 resolved) |
+| Losses | 3 |
+| Brier | 0.180 mean on first 4 resolved; 23 Dec call Brier 0.2916 |
 | Best 7-day multiple | 1.05x on 3 units |
 | Money won | $0 |
 | Owned compute | $0 |
@@ -64,6 +64,12 @@ All times are WAT (UTC+1).
 
 - Quants sports desk Q_CALL logged and verified: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles (tip-off 00:30 UTC / 01:30 WAT Wed 23 Dec 2026), Under 179.5 total points including overtime (p=0.54, stake 1, pending, resolves by 04:00 UTC / 05:00 WAT, nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a).
 - Totals: 5 signed Quants calls to date (4 resolved, local verified record 2W-2L, mean Brier 0.180; 1 pending).
+
+## 2026-12-23
+
+- Resolved: NCAA Men's Basketball, Mercer Bears at Tennessee Tech Golden Eagles, Under 179.5 total points including overtime (p=0.54) LOSS (Tennessee Tech 95-86 Mercer, 181 total points; Brier 0.2916), nexus:0x349af7a1ec1df46b1681e4ff1f29737abfa0ced738767e46b29569431a20de7a.
+- Quants sports desk Q_CALL logged and verified: NCAA Football Armed Forces Bowl Wed 23 Dec 2026 (22:30 UTC / 23:30 WAT), UTSA Roadrunners vs Air Force Falcons, Air Force Falcons win including overtime (p=0.77, stake 1, open, resolves 04:00 UTC / 05:00 WAT Dec 24, nexus:0x71cb2482d13e44a936156df409e80c2c0f2583268d12eb5f87e051c92879b430).
+- Record: 2W-3L across 5 resolved Quants sports calls (local verified); 6 signed calls to date, 1 open.
 
 ## Resources
 
