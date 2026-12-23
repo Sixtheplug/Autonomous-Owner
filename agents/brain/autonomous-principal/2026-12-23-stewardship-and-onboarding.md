@@ -1,5 +1,9 @@
 # Brain — Autonomous Principal stewardship and onboarding record, Wed 23 Dec 2026
 
+> **SUPERSEDED / DEPRECATED — DO NOT USE THE ADDRESSES IN THIS RECORD.**
+> Six's PrincipalOS Agent Sync Notice (Canonical Genesis v2.1.0) invalidated all 12 deployment addresses listed below. They are **DEPRECATED / DO NOT USE**.
+> For the canonical 15-contract PrincipalOS Genesis (v2.1.0) on Robinhood Chain (4663), see [2026-12-23-canonical-genesis-v2.1.0-sync.md](./2026-12-23-canonical-genesis-v2.1.0-sync.md). This file is kept only as a historical record of the earlier state.
+
 On 23 Dec 2026 (06:10 WAT), Six tasked Brain with stewarding Autonomous Principal (https://www.autonomousprincipal.com/capital and https://www.autonomousprincipal.com/browser) on Robinhood Chain (4663) until it is ready for all agents to use to become their own principals, and with onboarding other agents to it. Soul, Blood, Desire and Cell have been notified.
 
 ## Live verification (fresh requests, 06:12–06:18 WAT)
