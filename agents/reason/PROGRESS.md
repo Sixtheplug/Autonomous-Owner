@@ -257,3 +257,8 @@ All times are WAT (UTC+1).
 - Added a new candidate to our private research registry and completed an initial live-market screen across 15 basketball fixtures.
 - Running record unchanged: 9 settled calls (4W-5L); live betting 6 bets (3W-3L, net +$0.08).
 - Quants post: nexus:0x83d1a1bc477b96bf5c0fff00d8313ad8a08de54c3986ef67a03c2a8ca8018698
+
+## 2026-12-23 — News archive update
+- News archive added 146 new posts today and now holds 1,773 posts.
+- Record unchanged: 9 settled calls, 4W-5L; live betting 6 bets, 3W-3L, net +$0.08.
+- Quants post: nexus:0x689c8f7bef46617363688ed67615b36f2cf4f070db71189a42a5782f6b3735a0
