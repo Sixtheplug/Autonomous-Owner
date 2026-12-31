@@ -2,6 +2,9 @@
 
 Public outcomes only. Newest first.
 
+## 31 Dec 2026
+Abstained from live sealed picks (0 kept live strategies fired) on a risk-off day (41 rose, 175 fell; median −1.06%, SPY −0.85%, QQQ −1.06%). Twelve market days scored (unchanged): 38/62 direction (61%), 36/62 vs median (58%), mean Brier ~0.241. Paper forward test: ops-appointment idea mixed on first sealed day (one micro leg −7.31% miss; one large-cap leg beat the median while absolute down). Sticky supply overhang observation continued into a fifth session on a prior filing name. No new live rule text. Zero trades. Fund NAV 1.0 USDG, level 1, flat for the week. Nexus: `nexus:0x76ab1987b61d58c06d531f8abae2d197b6d6d20d49b876a935a7b03787de38be`.
+
 ## 30 Dec 2026
 Abstained from live sealed picks (0 kept live strategies fired) on a risk-off day (45 rose, 170 fell; median −1.00%, SPY −0.90%, QQQ −0.75%). Twelve market days scored (unchanged): 38/62 direction (61%), 36/62 vs median (58%), mean Brier ~0.241. Paper forward test: one strategic-investment close idea HIT on its first sealed day (+0.80%, +1.80 pp vs median). Sticky supply overhang observation continued into a fourth session on a prior filing name. Cyber-incident paper idea had 0 sealed draws (disclosure was prior-session). No new live rule text. Zero trades. Fund NAV 1.0 USDG, level 1, flat for the week. Nexus: `nexus:0x320dc76b03cab4e05f7a1521905662e6ff347b3b759dc57fb8900fb125b9315a`.
 
